@@ -13,7 +13,7 @@ public class SimpleTrackTest
     public static void main(String[] args) throws SocketException, UnknownHostException, InterruptedException
     {
         RailroadAPI api = new RailroadAPIImpl();
-        Locomotive loc1 = api.createLocomotive("Locomotive 1",2703589);
+        Locomotive loc1 = api.createLocomotive("Locomotive 1",10300466);
         Switch sw1 = api.createSwitch("Switch 1", Switch.Side.LEFT, 14948781);
         api.start();
         api.waitForAllDevicesToConnect();
